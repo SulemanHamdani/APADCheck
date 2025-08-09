@@ -9,7 +9,7 @@ export type Submission = {
   is_verified: boolean | null
 }
 
-const API_BASE = "http://localhost:8000"; // Replace with your actual API base URL
+const API_BASE = "https://api.apad.world"; // Replace with your actual API base URL
 
 // 1) Get all submissions (your backend uses POST)
 export async function fetchAllSubmissions(): Promise<Submission[]> {
